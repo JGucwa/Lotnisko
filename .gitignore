@@ -1,5 +1,5 @@
-build/
-manager
-controller
-plane
-lotnisko.log
+/build/
+/manager
+/controller
+/plane
+/lotnisko.log
